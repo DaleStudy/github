@@ -98,7 +98,7 @@ ${prDiff}
   }
 
   const data = await createChatCompletion(ai, {
-    model: "gpt-5-nano",
+    model: "gpt-6-luna",
     messages: [
       { role: "system", content: systemPrompt },
       { role: "user", content: userPrompt },
@@ -194,7 +194,7 @@ ${fileContent}
 위 코드에 사용된 알고리즘 패턴을 분석해주세요.`;
 
   const data = await createChatCompletion(ai, {
-    model: "gpt-5-nano",
+    model: "gpt-6-luna",
     messages: [
       { role: "system", content: systemPrompt },
       { role: "user", content: userPrompt },
