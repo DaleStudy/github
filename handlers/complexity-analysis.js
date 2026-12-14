@@ -294,7 +294,7 @@ export async function callComplexityAnalysis(fileEntries, ai) {
     ],
     response_format: { type: "json_object" },
     max_completion_tokens: 5000,
-    reasoning_effort: "minimal",
+    reasoning_effort: "none",
   });
   const content = data.choices[0]?.message?.content;
   if (!content) throw new Error("Empty response from OpenAI");
