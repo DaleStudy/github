@@ -287,7 +287,7 @@ export async function callComplexityAnalysis(fileEntries, ai) {
     .join("\n\n");
 
   const data = await createChatCompletion(ai, {
-    model: "gpt-5-nano",
+    model: "gpt-6-luna",
     messages: [
       { role: "system", content: SYSTEM_PROMPT },
       { role: "user", content: userPrompt },
