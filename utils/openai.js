@@ -104,7 +104,7 @@ ${prDiff}
       { role: "user", content: userPrompt },
     ],
     max_completion_tokens: 3000,
-    reasoning_effort: "minimal",
+    reasoning_effort: "none",
   });
   return data.choices[0]?.message?.content || "Failed to generate review";
 }
@@ -201,7 +201,7 @@ ${fileContent}
     ],
     response_format: { type: "json_object" },
     max_completion_tokens: 2000,
-    reasoning_effort: "minimal",
+    reasoning_effort: "none",
   });
   const content = data.choices[0]?.message?.content;
 
